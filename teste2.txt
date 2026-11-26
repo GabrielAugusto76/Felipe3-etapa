@@ -1,0 +1,33 @@
+Modelo: qwen3.5:4b
+Temperature: 0.9 | top_p: 0.5 | num_predict: 300
+Prompt: Escreva um algoritmo de ordenação Bubble Sort em C bem documentado.
+------------------------------------------------------------
+Aqui está uma implementação completa e bem documentada do algoritmo **Bubble Sort** (Ordenação por Bolhas) em linguagem C.
+
+Este código inclui:
+1.  Uma função principal para realizar a ordenação.
+2.  Uma função auxiliar para imprimir o array.
+3.  Comentários detalhados explicando a lógica de funcionamento.
+4.  Um exemplo de uso com dados de teste.
+
+```c
+#include <stdio.h>
+#include <stdlib.h> // Para malloc e free (opcional, mas boa prática)
+
+/**
+ * Função principal da ordenação Bubble Sort.
+ * 
+ * @param arr: Ponteiro para o array que será ordenado.
+ * @param n: Quantidade de elementos no array.
+ * 
+ * Lógica:
+ * O algoritmo repete a travessia do array várias vezes. Em cada passagem,
+ * ele compara elementos adjacentes e os troca se estiverem na ordem incorreta.
+ * Com o tempo, os maiores elementos "flutuam" para o final do array (como bolhas).
+ */
+void bubbleSort(int arr[], int n) {
+    // Loop externo controla o número de passagens necessárias
+    // No pior caso, precisamos de n-1 passagens.
+    for (int i = 0; i < n - 1; i++) {
+        
+        // Flag para otimização: se nenhuma troca foi

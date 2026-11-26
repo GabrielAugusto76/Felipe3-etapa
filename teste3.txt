@@ -1,0 +1,11 @@
+Modelo: qwen3.5:4b
+Temperature: 0.9 | top_p: 0.9 | num_predict: 50
+Prompt: Escreva um algoritmo de ordenação Bubble Sort em C bem documentado.
+------------------------------------------------------------
+```c
+/**
+ * Programa: Implementação do Algoritmo Bubble Sort em C
+ * 
+ * Descrição:
+ * Este programa lê uma sequência de números inteiros, ordena-os usando o 
+ * algoritmo Bubble Sort e exibe
